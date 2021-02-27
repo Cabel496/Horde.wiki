@@ -5,7 +5,7 @@ The difficulty system increases Horde's difficulty in a multitude of aspects.
 - Health scaling. Enemies have increased health.
 - Damage scaling. Enemies deal increased damage.
 - Numbers scaling: The number of enemies that you need to defeat in a wave increases.
-- Intensity scaling: Enemies will spawn closer and in larger packs. The maximum number of alive enemies will also increase. In short, this makes you feel that enemies come faster and denser.
+- Intensity scaling: Enemies will spawn closer and in larger packs. The maximum number of alive enemies will also increase. In short, this makes you feel that enemies are coming faster and denser.
 
 # Economy
 - Players receive less starting money.
