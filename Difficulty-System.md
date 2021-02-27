@@ -13,7 +13,7 @@ The difficulty system increases Horde's difficulty in a multitude of aspects.
 - Ammo boxes spawn less.
 
 ## Endless Mode
-If you are playing endless mode, the additional health/damage modifiers from endless mode will stack with difficulty system.
+If you are playing endless mode, the additional health/damage modifiers from endless mode will stack with the difficulty system.
 
 ## Misc
 - Players receive increased fall damage. On Realism, they receive realistic fall damage as would in Counter-strike: Source.
