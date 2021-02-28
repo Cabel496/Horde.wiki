@@ -14,7 +14,7 @@ The difficulty system increases Horde's difficulty in a multitude of aspects.
 
 ## Endless Mode
 - Endless scaling is exponential, starting at Wave 11.
-- If you are playing endless mode, the additional health/damage modifiers from endless mode will stack with the difficulty system.
+- The additional health/damage scaling from endless mode will stack with the difficulty system.
 
 ## Misc
 - Players receive increased fall damage. On Realism, they receive realistic fall damage as would in Counter-strike: Source.
