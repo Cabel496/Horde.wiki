@@ -10,6 +10,8 @@ Examples of Give Entities are ammo, health vials, batteries, attachments, Arctic
 
 So far, only ArcCW's attachments will appear in the attachment menu. If your weapon pack's attachments happen to be entities, you can add them in Special/Equipment menu.
 
+You may notice that in the default config for ArcCW barrel/mag attachments, if a weapon doesn't have those attachments then those attachments will not appear in the shop. This functionality has not yet been exposed.
+
 ## drop_entity
 Drop Entity will be dropped at a certain distance from the player. You can only add these to Special/Equipment.
 
