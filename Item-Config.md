@@ -13,6 +13,6 @@ So far, only ArcCW's attachments will appear in the attachment menu. If your wea
 ## drop_entity
 Drop Entity will be dropped at a certain distance from the player. You can only add these to Special/Equipment.
 
-The drop position can be configured using **x** (horizontal distance from the player), **z** (vertical distance from the player). You can also set the rotation of the object using **yaw**. The number of Drop Entities a player owns can be limited.
+The drop position can be configured using **x** (horizontal distance from the player), **z** (vertical distance from the player). You can also set the rotation of the object using **yaw**. The number of Drop Entities a player owns is limited.
 
 Examples of Drop Entities are NPCs (e.g. turret), props, physical objects. NPC Drop Entities have **No Player Collision** and should always be **friendly** to players.
