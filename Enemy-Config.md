@@ -11,6 +11,6 @@ Elite monsters scale health based on the number of players.
 ## Boss
 Boss monsters scale health based on the number of players. Please note that when a boss dies, every player will receive the same kill reward.
 - End Wave On Death: When checked, the wave ends as soon as the boss dies.
-- Spawn Unlimited Enemies: When the boss is alive, enemies will spawn infinitely.
+- Spawn Unlimited Enemies: When the boss is alive, enemies will spawn infinitely. If you checked this, make sure you check End Wave On Death or the wave will go on infinitely.
 - Spawn Enemies When Health Dropped to x: Set this to 1 if you want enemies to always spawn. Set this to 0 then enemies will never spawn. Otherwise, enemies will spawn once the boss's health dropped to the ratio you sent.
 - Music: You need to set both the music and the duration. The duration is used for looping the music. If no duration is set or duration is 0, then the music will not be looped.
