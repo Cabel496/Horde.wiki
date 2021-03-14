@@ -9,7 +9,7 @@ Limits the maximum number of a spawned enemy. Note that you don't want to set to
 Elite monsters scale health based on the number of players.
 
 ## Boss
-Boss monsters scale health based on the number of players.
+Boss monsters scale health based on the number of players. Please note that when a boss dies, every player will receive the same kill reward.
 - Spawn Unlimited Enemies: When the boss is alive, enemies will spawn infinitely.
 - Spawn Enemies When Health Dropped to x: Set this to 1 if you want enemies to always spawn. Set this to 0 then enemies will never spawn. Otherwise, enemies will spawn once the boss's health dropped to the ratio you sent.
 - Music: You need to set both the music and the duration. The duration is used for looping the music. If no duration is set or duration is 0, then the music will not be looped.
