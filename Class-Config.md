@@ -1,1 +1,1 @@
-c
+Currently, you are only able to edit class descriptions.
