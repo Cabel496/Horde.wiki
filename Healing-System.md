@@ -1,1 +1,1 @@
-a
+GMOD does not have any form of built-in healing system. Horde therefore implemented its own healing system which YOU MUST USE if you want any buffs/statistics from Horde to apply.
