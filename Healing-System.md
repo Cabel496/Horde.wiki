@@ -1,5 +1,5 @@
 # Mechanics
-GMOD does not have any form of built-in healing system. Horde therefore implemented its own healing system which YOU MUST USE if you want any buffs/statistics from Horde to apply.
+GMOD does not have any form of built-in healing system. Starting at 1.0.4.0, Horde implemented its own healing system which YOU MUST USE if you want any buffs/statistics from Horde to apply.
 
 Use `HORDE:OnPlayerHeal(self, healinfo)` to apply healing.
 Use `Horde_ApplyHeal(ply, healinfo)` hook for healing detection.
