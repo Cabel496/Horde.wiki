@@ -5,5 +5,11 @@ Use `HORDE:OnPlayerHeal(self, healinfo)` to apply healing.
 Use `Horde_ApplyHeal(ply, healinfo)` hook for healing detection.
 See https://github.com/tpan496/Horde/blob/main/gamemode/sv_heal.lua.
 
+# Example
+```
+local healinfo = HealInfo:New({amount=5, healer=ply_healer})
+HORDE:OnPlayerHeal(ply_to_be_healed, healinfo)
+```
+
 # Note
 You DO NOT NEED TO CHECK MAX HEALTH of players to apply healing; this is already handled by Horde.
