@@ -11,7 +11,7 @@ Complexity: EASY
 The Demolition class is a crowd-control class that can also provide high single target damage if necessary.
 Complexity: MEDIUM
 # Ghost
-The Ghost class is focused on bursting down single target enemies with the help of Camouflage.
+The Ghost class is focused on bursting down single target enemies with Camouflage.
 Difficulty: HIGH
 # Survivor
 The Survivor class can be played into any class to fill in the missing roles for the team.
