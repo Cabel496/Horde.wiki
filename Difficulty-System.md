@@ -12,6 +12,10 @@ The difficulty system increases Horde's difficulty in a multitude of aspects.
 - Players receive fewer kill rewards.
 - Ammo boxes spawn less.
 
+# Mutation
+- Mutation does not appear on Normal/Hard.
+- Mutation occurs more on Nightmare difficulty.
+
 ## Endless Mode
 - Endless scaling is exponential, starting at Wave 11.
 - The additional health/damage scaling from endless mode will stack with the difficulty system.
