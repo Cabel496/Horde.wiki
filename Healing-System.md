@@ -1,7 +1,9 @@
 # Mechanics
 GMOD does not have any form of built-in healing system. Horde therefore implemented its own healing system which YOU MUST USE if you want any buffs/statistics from Horde to apply.
 
-Use `HORDE:OnPlayerHeal(self, healinfo)` to apply healing. See https://github.com/tpan496/Horde/blob/main/gamemode/sv_heal.lua.
+Use `HORDE:OnPlayerHeal(self, healinfo)` to apply healing.
+Use `Horde_ApplyHeal(ply, healinfo)` hook for healing detection.
+See https://github.com/tpan496/Horde/blob/main/gamemode/sv_heal.lua.
 
 # Note
 You DO NOT NEED TO CHECK MAX HEALTH of players to apply healing; this is already handled by Horde.
