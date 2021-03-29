@@ -4,12 +4,12 @@ Left Perks: Single target damage and survivability.<br/>
 Right Perks: Adrenaline stacking.
 # Medic
 The Medic class is a durable support class that focuses on healing and buffing teammates.<br/>
-Left Perks: Focus on offensive buffs and clearing.<br/>
-Right Perks: Focus on defensive buffs.
+Left Perks: On offensive buffs and clearing.<br/>
+Right Perks: Defensive buffs.
 # Heavy
 The Heavy class is a tank class that provides strong suppression firepower.<br/>
-Left Perks: Focus on tankiness.<br/>
-Right Perks: Focus on applying debuffs and special damage immunity.
+Left Perks: Tankiness.<br/>
+Right Perks: Debuffs and special damage immunity.
 # Demolition
 The Demolition class is a crowd-control class that can also provide high single target damage if necessary.<br/>
 Left Perks: Blast damage/Single-target<br/>
