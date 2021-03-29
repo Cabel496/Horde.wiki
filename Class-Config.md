@@ -1,1 +1,1 @@
-Currently, you are only able to edit class descriptions.
+Place to change icon, name, description, perks. Actually not much to document here.
