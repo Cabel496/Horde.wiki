@@ -1,6 +1,6 @@
 # Assault
 The Assault class is an all-purpose fighter with high mobility and a focus on Adrenaline stacks.<br/>
-Left Perks: A focus on single target damage and survivability.<br/>
+Left Perks: Single target damage and survivability.<br/>
 Right Perks: Adrenaline stacking.
 # Medic
 The Medic class is a durable support class that focuses on healing and buffing teammates.<br/>
