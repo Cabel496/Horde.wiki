@@ -4,7 +4,7 @@ Left Perks: Single target damage and survivability.<br/>
 Right Perks: Adrenaline stacking.
 # Medic
 The Medic class is a durable support class that focuses on healing and buffing teammates.<br/>
-Left Perks: On offensive buffs and clearing.<br/>
+Left Perks: Offensive buffs and clearing.<br/>
 Right Perks: Defensive buffs.
 # Heavy
 The Heavy class is a tank class that provides strong suppression firepower.<br/>
