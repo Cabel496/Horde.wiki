@@ -14,7 +14,7 @@ damage taken = (reduce1 * reduce2 * reduce3 * ...) * (1 - (resistance1 + resista
 ## Hook
 ```
 "Horde_OnPlayerDamageTaken", ply, dmg, bonus
-bonus = {resistance=custom_resistance, evasion=custom_evasion}
+bonus = {resistance=custom_resistance, reduce=custom_reduce, evasion=custom_evasion}
 ```
 
 # Usage Examples
