@@ -10,11 +10,11 @@ bonus = {increase=custom_increase, more=custom_more}
 
 # Damage Taken Mechanism
 Evasion chance is first calculated.
-damage taken = (reduce1 * reduce2 * reduce3 * ...) * (1 - (resistance1 + resistance2 + resistance3)) * base_damage_taken
+damage taken = (less1 * less2 * less3 * ...) * (1 - (resistance1 + resistance2 + resistance3)) * base_damage_taken
 ## Hook
 ```
 "Horde_OnPlayerDamageTaken", ply, dmg, bonus
-bonus = {resistance=custom_resistance, reduce=custom_reduce, evasion=custom_evasion}
+bonus = {resistance=custom_resistance, less=custom_less, evasion=custom_evasion}
 ```
 
 # Usage Examples
