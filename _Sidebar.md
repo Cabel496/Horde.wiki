@@ -2,4 +2,5 @@
 - [Item](https://github.com/tpan496/Horde/wiki/Item-Config)
 - [Enemy](https://github.com/tpan496/Horde/wiki/Enemy-Config)
 - [Perk](https://github.com/tpan496/Horde/wiki/Creating-Custom-Perks)
-- [Mutatiaon](https://github.com/tpan496/Horde/wiki/Creating-Custom-Mutations)
+- [Mutation](https://github.com/tpan496/Horde/wiki/Creating-Custom-Mutations)
+- [Lua Item/Enemy Config Addon](https://github.com/tpan496/Horde/wiki/Creating-External-Lua-Config-Addons)
