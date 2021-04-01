@@ -13,7 +13,7 @@ Evasion is first calculated and rolled. No damage is taken if evasion is success
 `damage taken = (less1 * less2 * ...) * (1 - (resistance1 + resistance2 + ...)) * base_damage_taken`
 ## Hook
 ```
-"Horde_OnPlayerDamageTaken", ply, dmg, bonus
+"Horde_OnPlayerDamageTaken", ply, dmginfo, bonus
 bonus = {resistance=custom_resistance, less=custom_less, evasion=custom_evasion}
 ```
 
