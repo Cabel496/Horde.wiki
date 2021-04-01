@@ -9,7 +9,7 @@ bonus = {increase=custom_increase, more=custom_more}
 ```
 
 # Damage Taken Mechanism
-Evasion chance is first calculated.<br/>
+Evasion is first calculated and rolled. No damage is taken if evasion is successful.<br/>
 `damage taken = (less1 * less2 * less3 * ...) * (1 - (resistance1 + resistance2 + resistance3)) * base_damage_taken`
 ## Hook
 ```
