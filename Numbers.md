@@ -1,2 +1,2 @@
 # Enemies Per Wave (Base)
-15, 19, 23, 27, 30, 33, 36, 39, 42, 45
+https://github.com/tpan496/Horde/blob/53ad71491e6060e1d0db5b1888c9b93694b74fd3/gamemode/sh_horde.lua#L77
