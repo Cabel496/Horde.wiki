@@ -40,7 +40,7 @@ You need to change these BEFORE your game/server starts to take effect.
 e.g. <br />
 At 2, Tier 2 perks are unlocked after (start_wave + 2 * 1). Tier 3 perks are unlocked after (start_wave + 2 * 2).<br />
 At 3, Tier 2 perks are unlocked after (start_wave + 3 * 1). Tier 3 perks are unlocked after (start_wave + 3 * 2).
-- horde_free_perks - This command sets start_wave and scaling to be both 0.
+- horde_testing_free_perks - This command sets start_wave and scaling to be both 0.
 
 #### UI Settings
 - horde_enable_scoreboard(0/1) - Enables built-in scoreboard. 1 by default.
