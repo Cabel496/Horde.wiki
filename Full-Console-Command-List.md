@@ -32,6 +32,7 @@ You need to change these BEFORE your game/server starts to take effect.
 - horde_enable_starter(0/1) - Give player starter weapons or not.
 - horde_arccw_attinv_free(0/1) - Enables free ArcCW attachments or not. 1 by default.
 - horde_testing_unlimited_class_change - Allows for unlimited class changes during break. Please use this only for testing purposes. I will not fix any problems that might be caused by this.
+- horde_testing_wave_goto(1-10). This directly jumps to the given wave and starts the wave.
 
 #### Perk Settings
 - horde_enable_perk(0/1) - Enables perks or not. Default is 1.
