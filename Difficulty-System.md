@@ -12,7 +12,7 @@ The difficulty system increases Horde's difficulty in a multitude of aspects.
 - Players receive fewer kill rewards.
 - Ammo boxes spawn less.
 
-# Mutation
+## Mutation
 - Random mutations do not appear on Normal/Hard.
 - Random mutations occur more often on Nightmare difficulty.
 
