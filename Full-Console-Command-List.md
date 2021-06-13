@@ -8,6 +8,7 @@
 - horde_class_config: Console variant for !classconfig.
 - horde_start: Console variant for !start.
 - horde_enable_halo(0/1): Enable highlight for last 10 enemies. 1 by default.
+- horde_disable_default_gadget_use_key(0/1): Disable the default T key bind for using active gadget or not.
 
 ### Server:
 You need to change these BEFORE your game/server starts to take effect.
@@ -33,6 +34,7 @@ You need to change these BEFORE your game/server starts to take effect.
 - horde_arccw_attinv_free(0/1) - Enables free ArcCW attachments or not. 1 by default.
 - horde_testing_unlimited_class_change - Allows for unlimited class changes during break. Please use this only for testing purposes. I will not fix any problems that might be caused by this.
 - horde_testing_wave_goto(1-10). Directly jumps to the given wave and starts the wave.
+- horde_testing_display_damage(0/1): Display damage related information or not.
 
 #### Perk Settings
 - horde_enable_perk(0/1) - Enables perks or not. Default is 1.
@@ -67,3 +69,6 @@ At 3, Tier 2 perks are unlocked after (start_wave + 3 * 1). Tier 3 perks are unl
 
 #### Voting Settings
 - horde_ready_countdown_ratio(0-1) - Ratio of players required to start the game (0-1).
+
+#### Gadgets
+- horde_use_gadget: You can bind this to a different key other than T to use active gadgets.
