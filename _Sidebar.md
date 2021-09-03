@@ -15,3 +15,5 @@
 - [Difficulty System](https://github.com/tpan496/Horde/wiki/Difficulty-System)
 - [Damage System](https://github.com/tpan496/Horde/wiki/Damage-System)
 - [Healing System](https://github.com/tpan496/Horde/wiki/Healing-System)
+### Mapping
+- [Mapping](https://github.com/tpan496/Horde/wiki/Mapping)
