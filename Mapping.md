@@ -9,3 +9,5 @@ Note that when fixed spawn points are present, enemies will no longer despawn du
 Sample maps:
 - hr_desolate (https://steamcommunity.com/sharedfiles/filedetails/?id=2592100078)
 - hr_mobius (https://steamcommunity.com/sharedfiles/filedetails/?id=2592096630)
+
+[[images/mapping.png]]
