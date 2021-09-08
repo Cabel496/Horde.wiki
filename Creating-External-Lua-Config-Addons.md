@@ -8,7 +8,7 @@ You config addons should stay in `garrysmod/addons/your-config/lua/horde/gamemod
 CONFIG = {}
 CONFIG.name = "custom_config" -- YOU MUST NAME IT! Used for horde_external_lua_config.
 
--- Leaving Config.items = {} will use the default item config setup.
+-- Leaving CONFIG.items = {} will use the default item config setup.
 CONFIG.items = {
     -- key and class must be the same!
     -- Weapon Entity Example:
@@ -49,7 +49,7 @@ CONFIG.items = {
     }
 }
 
--- Leaving Config.enemies = {} will use the default enemies config setup.
+-- Leaving CONFIG.enemies = {} will use the default enemies config setup.
 CONFIG.enemies = {
     -- Since key has to be unique, you can use npc name + wave for the key.
     HugeZombie1 = {
