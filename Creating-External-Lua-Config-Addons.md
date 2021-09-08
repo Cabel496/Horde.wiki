@@ -49,7 +49,7 @@ CONFIG.items = {
     }
 }
 
--- Leaving Config.enemies = {} will use the default item config setup.
+-- Leaving Config.enemies = {} will use the default enemies config setup.
 CONFIG.enemies = {
     -- Since key has to be unique, you can use npc name + wave for the key.
     HugeZombie1 = {
