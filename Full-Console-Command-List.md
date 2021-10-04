@@ -35,6 +35,8 @@ You need to change these BEFORE your game/server starts to take effect.
 - horde_testing_unlimited_class_change - Allows for unlimited class changes during break. Please use this only for testing purposes. I will not fix any problems that might be caused by this.
 - horde_testing_wave_goto(1-10). Directly jumps to the given wave and starts the wave.
 - horde_testing_display_damage(0/1): Display damage related information or not.
+- horde_testing_disable_level_restrictions: Only usable in sandbox mode. Disables level restrictions.
+- horde_testing_give_skull_tokens (amount): Only usable in sandbox mode. Gives skull tokens to yourself. 
 
 #### Perk Settings
 - horde_enable_perk(0/1) - Enables perks or not. Default is 1.
