@@ -9,7 +9,7 @@ Note that when fixed spawn points are present, enemies will no longer despawn du
 - Spawn distribution setters: You only need to place ONE such entity in your map. It decides the spawn patterns of enemies. You can place it anywhere in the map.
   - info_horde_spawn_distribution_proximity: Default setting. Spawn enemies based on proximity (uses min/max distances).
   - info_horde_spawn_distribution_uniform: Spawn enemies randomly across all spawn points.
-  - info_horde_spawn_distribution_proximity_noisy: Similar to the default setting, but allows few enemies to spawn randomly.
+  - info_horde_spawn_distribution_proximity_noisy: Similar to the default setting, but allows few enemies to spawn randomly. Essentially a combination of uniform and proximity.
 
 # Sample maps:
 ## hr_desolate 
