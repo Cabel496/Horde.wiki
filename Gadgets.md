@@ -46,3 +46,25 @@ Greatly increases skull tokens drop chance.
 *Active Ability*: Heals the user for 25 health.  
 *Cooldown*: 10 Seconds.  
 *Note*: This allows the player to sustain health without using Medkits.
+
+## Cortex
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/cortex.png" width="128">
+
+*Active Ability*: Grants the user 1 Adrenaline stack per every enemy nearby. Grants 2 charges if the enemy is an elite. 
+*Cooldown*: 20 Seconds.  
+*Note*: With maxed-out Adrenaline stacks using certain perks, Cortex can instantly grant 7 stacks of Adrenaline.
+
+## Neuro Amplifier
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/neuro_amplifier.png" width="128">
+
+Adrenaline also provides 6% evasion per stack.   
+*Note*: Gives 42% evasion at max stack.
+
+## Ouroboros
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/ouroboros.png" width="128">
+
+While you have greater than 50% health, lose 1 health per second.  
+While you have less than 50% health, gain 2 health per second.
+For each 1% health missing, grant 0.8% increase in damage.
+
+*Note*: At 50 health, your health will remain stable and the gadget provides you 40% increase in damage.
