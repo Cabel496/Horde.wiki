@@ -127,3 +127,99 @@ If the target is an enemy, leeches health from the target.
 If the target is an ally, restores health to the ally.  
 *Cooldown*: 2 Seconds.  
 *Note*: The beam disconnects if the target is too far away. Heals 1 health every 0.5 seconds.
+
+# Demolition
+## Proximity Defense
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/proximity_defense.png" width="128">
+
+*Active Ability*: Triggers an explosion that Stuns nearby enemies.  
+*Cooldown*: 20 Seconds.
+
+## Projectile Launcher (Blast)
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/projectile_launcher_blast.png" width="128">
+
+*Active Ability*: Shoots an explosive projectile.  
+Projectile deals 100 Blast damage.  
+Generates 3 extra explosions after a short delay.  
+*Cooldown*: 10 Seconds.  
+*Note*: The extra explosions also deal 100 Blast damage. Pair this with the Knockout perk to maximize damage.
+
+## Nitrous Propellor
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/nitrous_propellor.png" width="128">
+
+*Active Ability*: Propels you forward and upward with a chemical explosion.  
+*Cooldown*: 8 Seconds.  
+*Note*: The explosion does not deal any damage.
+
+## IED
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/ied.png" width="128">
+
+*Active Ability*: Drops an Improvised Explosive Device on the ground.  
+IED explodes when an enemy comes in range.  
+You have 5 IED charges.  
+IED recharges after detonation.  
+*Cooldown*: 0.2 Seconds.  
+*Note*: Each IED explosion deals 100 damage.
+
+# Ghost
+## Optical Camouflage
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/optical_camouflage.png" width="128">
+
+*Active Ability*: Grants Camouflage for 5 seconds.  
+50% increased evasion during Camouflage.  
+*Duration*: 5 Seconds.   
+*Cooldown*: 25 Seconds.  
+*Note*: The granted Camouflage effect will not be affected by running/attacking.
+
+## Projectile Launcher (Ballistic)
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/projectile_launcher_ballistic.png" width="128">
+
+*Active Ability*: Shoots a ballistic projectile.  
+Projectile deals 150 Ballistic damage.  
+Stuns enemy on hit.  
+*Cooldown*: 10 Seconds.  
+*Note*: Allows Ghost to perform takedown combos on stunned enemies.
+
+## Death Mark
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/death_mark.png" width="128">
+
+*Active Ability*: Places a mark on the targeted enemy.  
+Marked enemy takes 15% more damage.  
+Marked enemy explodes on death, dealing damage based on its health.
+The mark lasts for 10 seconds.  
+You can only mark 1 enemy at a time.  
+*Cooldown*: 3 Seconds.  
+*Note*: The mark is visible to all players.
+
+## Gunslinger
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/gunslinger.png" width="128">
+
+25% more Pistol damage.  
+25% more Pistol headshot damage.
+
+# Engineer
+## Displacer
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/displacer.png" width="128">
+*Active Ability*: Instantly moves the targeted minion to your side.  
+*Cooldown*: 5 Seconds.  
+
+## Turret Pack
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/turret_pack.png" width="128">
+*Active Ability*: Deploys a temporary turret.  
+Turret has 50% less health.  
+Turret is destroyed when duration expires.  
+*Duration*: 20 Seconds.  
+*Cooldown*: 30 Seconds.  
+*Note*: Essentially allows you to bring an extra redeployable turret.
+
+## E-Parasite
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/e_parasite.png" width="128">
+*Active Ability*: Projects an E-Parasite capsule that infects enemies on contact.  
+E-Parasite counts as a minion.  
+E-Parasite deals continuous damage to enemies.  
+You leech health from damage dealt by E-Parasite.  
+Enemies killed while infected by E-Parasite explode on death.  
+*Duration*: 10 Seconds.
+*Cooldown*: 20 Seconds.
+*Note*: Since E-Parasite is a minion, all minion perks apply to it.
+
