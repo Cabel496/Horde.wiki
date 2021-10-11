@@ -84,7 +84,7 @@ For each 1% health missing, grant 0.8% increase in damage.
 *Active Ability*: Movespeed reduced by 50%.  
 25% increased Global damage resistance.  
 25% increased Physical damage resistance.
-*Duration*: 5 seconds.
+*Duration*: 5 seconds.  
 *Cooldown*: 25 Seconds.  
 *Note*: Pairing this with Liquid Armor perk allows you to become completely immune to Physical damage.
 
@@ -234,7 +234,7 @@ Enemies killed while infected by E-Parasite explode on death.
 *Active Ability*: 25% increased damage.  
 25% increased Global damage resistance.  
 25% increased move speed.  
-*Duration*: 8 Seconds.
+*Duration*: 8 Seconds.  
 *Cooldown*: 30 Seconds.  
 
 ## Flash
