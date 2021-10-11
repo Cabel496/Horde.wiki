@@ -248,7 +248,7 @@ Provides a short invincibility frame.
 ## Aerial Guard
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/aerial_guard.png" width="128">
 
-Take 65% less Physical damage taken while in air. 
+Take 65% less Physical damage taken while in air.  
 *Note*: Allows Berserker to block a significant amount of damage with a timed jump.
 
 ## Hemocannon
@@ -260,3 +260,58 @@ The explosion deals 100 Slashing damage.
 Has a maximum of 5 charges.  
 *Cooldown*: 0.5 Seconds.  
 *Note*: Provides a source of ranged attack at the cost of health. Players can choose to pair this with Bloodlust skill to regain the lost health.
+
+# Warden
+## Solar Array
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/solary_array.png" width="128">
+
+*Active Ability*: Drops an armor battery.
+*Cooldown*: 30 Seconds.
+
+## Projectile Launcher (Shock)
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/projectile_launcher_shock.png" width="128">
+
+*Active Ability*: Shoots a magnetic projectile that pierces enemies.  
+Generates a shockwave each time the projectile hits an enemy.  
+Shockwave deals 125 Shock damage.  
+*Cooldown*: 10 Seconds.  
+
+## Watchtower Pack
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/watchtower_pack.png" width="128">
+
+*Active Ability*: Deploys an extra Watchtower.  
+*Cooldown*: 30 Seconds.  
+
+## Shock Nova
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/shock_nova.png" width="128">
+
+*Active Ability*: Warden Aura rapidly generates a series of shockwaves.  
+Each shockwave deals 50 Shock damage.  
+*Duration*: 5 Seconds. 
+*Cooldown*: 10 Seconds.  
+*Note*: Generates 1 shockwave every 0.25 Seconds. The shockwave range is affected by the range of you Warden's Aura.
+
+# Cremator
+## Butane Can
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/butane_can.png" width="128">
+
+*Active Ability*: Drops a Butane Can that explodes on physical impact.  
+Explosion deals 375 Fire damage.  
+Only 1 Butane Can can be spawned at a time.  
+*Cooldown*: 30 Seconds.
+
+## Projectile Launcher (Fire)
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/projectile_launcher_fire.png" width="128">
+
+*Active Ability*: Shoots a flaming projectile.  
+Ignites all enemies caught in the explosion.  
+Deals 20 base Ignite damage.  
+*Cooldown*: 10 Seconds.
+*Note*: Pair this with Ignite-related perks to achieve maximum damage.
+
+## Barbeque
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/barbeque.png" width="128">
+
+Ignited enemies killed by you drop edible gibs.  
+Each gib restores 5 health.  
+*Note*: The number of gibs dropped is related to the victim's maximum health.
