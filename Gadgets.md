@@ -263,7 +263,7 @@ Has a maximum of 5 charges.
 
 # Warden
 ## Solar Array
-<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/solary_array.png" width="128">
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/solar_array.png" width="128">
 
 *Active Ability*: Drops an armor battery.
 *Cooldown*: 30 Seconds.
@@ -306,7 +306,7 @@ Only 1 Butane Can can be spawned at a time.
 *Active Ability*: Shoots a flaming projectile.  
 Ignites all enemies caught in the explosion.  
 Deals 20 base Ignite damage.  
-*Cooldown*: 10 Seconds.
+*Cooldown*: 10 Seconds.  
 *Note*: Pair this with Ignite-related perks to achieve maximum damage.
 
 ## Barbeque
