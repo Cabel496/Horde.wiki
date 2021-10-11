@@ -126,4 +126,4 @@ Projectile heals 25 health to nearby players.
 If the target is an enemy, leeches health from the target.  
 If the target is an ally, restores health to the ally.  
 *Cooldown*: 2 Seconds.  
-*Note*: The beam disconnects if the target is too far away.
+*Note*: The beam disconnects if the target is too far away. Heals 1 health every 0.5 seconds.
