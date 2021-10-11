@@ -22,3 +22,18 @@ Note: Purchasing this as Demolition allows you to become immune to Blast damage.
 
 10% increased Physical damage resistance.  
 Note: Physical damage sources include Ballistic, Melee, and Physics Interactions.
+## Corporate Mindset
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/corporate_mindset.png" width="128">
+
+Greatly increases skull tokens drop chance.
+
+# Survivor Gadgets
+## Damage Booster
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/damage_booster.png" width="128">
+
+25% increased damage.  
+
+## Vitality Booster
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/vitality_booster.png" width="128">
+
+25% increased maximum health.  
