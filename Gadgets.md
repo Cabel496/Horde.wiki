@@ -64,7 +64,41 @@ Adrenaline also provides 6% evasion per stack.
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/ouroboros.png" width="128">
 
 While you have greater than 50% health, lose 1 health per second.  
-While you have less than 50% health, gain 2 health per second.
+While you have less than 50% health, gain 2 health per second.  
 For each 1% health missing, grant 0.8% increase in damage.
 
 *Note*: At 50 health, your health will remain stable and the gadget provides you 40% increase in damage.
+
+# Heavy
+## Energy Shield
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/energy_shield.png" width="128">
+
+*Active Ability*: Temporarily gains 25 armor.
+*Duration*: 5 seconds.
+*Cooldown*: 15 Seconds.  
+
+## Hardening Injection
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/hardening_injection.png" width="128">
+
+*Active Ability*: Movespeed reduced by 50%.  
+25% increased Global damage resistance.  
+25% increased Physical damage resistance.
+*Duration*: 5 seconds.
+*Cooldown*: 25 Seconds.  
+*Note*: Pairing this with Liquid Armor perk allows you to become completely immune to Physical damage.
+
+## Exoskeleton
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/exoskeleton.png" width="128">
+
+*Active Ability*: Provides a short movement boost.  
+*Passive Ability*: Disables running.  
+20% increased Global damage resistance.
+*Cooldown*: 5 Seconds.  
+*Note*: Essentially grants permanent damage resistance at the cost of mobility.
+
+## T-Virus
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/t_virus.png" width="128">
+
+Converts your armor to health.  
+Cannot convert past 250% health.  
+*Note*: Conversion occurs once per second. Receiving healing will not allow the player to accumulate extra health. Instead, he can only obtain extra health through sources of armor recovery (e.g. purchasing armor, armor regen).
