@@ -1,6 +1,6 @@
 Gadgets are additional passive/active skills that can be purchased in Horde. While some of them improve the existing abilities of a class, others can completely transform player strategies.
 
-** To see the gadgets, you need to enable DARK MODE in github!**
+**To see the gadgets, you need to enable DARK MODE in github!**
 
 # Universal Gadgets
 ## Heat Plating
