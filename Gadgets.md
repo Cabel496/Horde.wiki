@@ -50,7 +50,8 @@ Greatly increases skull tokens drop chance.
 ## Cortex
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/cortex.png" width="128">
 
-*Active Ability*: Grants the user 1 Adrenaline stack per every enemy nearby. Grants 2 charges if the enemy is an elite. 
+*Active Ability*: Grants the user 1 Adrenaline stack per every enemy nearby.  
+Grants 2 charges if the enemy is an elite.  
 *Cooldown*: 20 Seconds.  
 *Note*: With maxed-out Adrenaline stacks using certain perks, Cortex can instantly grant 7 stacks of Adrenaline.
 
@@ -200,11 +201,13 @@ You can only mark 1 enemy at a time.
 # Engineer
 ## Displacer
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/displacer.png" width="128">
+
 *Active Ability*: Instantly moves the targeted minion to your side.  
 *Cooldown*: 5 Seconds.  
 
 ## Turret Pack
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/turret_pack.png" width="128">
+
 *Active Ability*: Deploys a temporary turret.  
 Turret has 50% less health.  
 Turret is destroyed when duration expires.  
@@ -214,6 +217,7 @@ Turret is destroyed when duration expires.
 
 ## E-Parasite
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/e_parasite.png" width="128">
+
 *Active Ability*: Projects an E-Parasite capsule that infects enemies on contact.  
 E-Parasite counts as a minion.  
 E-Parasite deals continuous damage to enemies.  
