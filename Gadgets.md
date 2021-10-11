@@ -73,8 +73,8 @@ For each 1% health missing, grant 0.8% increase in damage.
 ## Energy Shield
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/energy_shield.png" width="128">
 
-*Active Ability*: Temporarily gains 25 armor.
-*Duration*: 5 seconds.
+*Active Ability*: Temporarily gains 25 armor.  
+*Duration*: 5 seconds.  
 *Cooldown*: 15 Seconds.  
 
 ## Hardening Injection
