@@ -37,3 +37,11 @@ Greatly increases skull tokens drop chance.
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/vitality_booster.png" width="128">
 
 25% increased maximum health.  
+
+# Assault Gadgets
+## IV Injection
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/iv_injection.png" width="128">
+
+Active Ability: Heals the user for 25 health.  
+Cooldown: 10 Seconds.  
+Note: This allows the player to sustain health without using Medkits.
