@@ -108,7 +108,7 @@ Cannot convert past 250% health.
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/life_diffuser.png" width="128">
 
 *Active Ability*: Triggers a pulse that heals nearby players.  
-Heals 20 health.
+Heals 20 health.  
 *Cooldown*: 8 Seconds. 
 
 ## Projectile Launcher (Heal)
