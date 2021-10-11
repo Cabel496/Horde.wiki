@@ -4,6 +4,7 @@ Gadgets are additional passive/active skills that can be purchased in Horde. Whi
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/heat_plating.png" width="128">
 
 20% increased Fire and Plasma damage resistance.
+*Note*: Purchasing this as Cremator allows you to become immune to Fire damage.
 ## Shock Plating
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/shock_plating.png" width="128">
 
@@ -12,7 +13,7 @@ Gadgets are additional passive/active skills that can be purchased in Horde. Whi
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/blast_plating.png" width="128">
 
 20% increased Blast damage resistance.  
-Note: Purchasing this as Demolition allows you to become immune to Blast damage.
+*Note*: Purchasing this as Demolition allows you to become immune to Blast damage.
 ## Detoxifier
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/detoxifier.png" width="128">
 
@@ -21,7 +22,7 @@ Note: Purchasing this as Demolition allows you to become immune to Blast damage.
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/heat_plating.png" width="128">
 
 10% increased Physical damage resistance.  
-Note: Physical damage sources include Ballistic, Melee, and Physics Interactions.
+*Note*: Physical damage sources include Ballistic, Melee, and Physics Interactions.
 ## Corporate Mindset
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/corporate_mindset.png" width="128">
 
@@ -42,6 +43,6 @@ Greatly increases skull tokens drop chance.
 ## IV Injection
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/iv_injection.png" width="128">
 
-Active Ability: Heals the user for 25 health.  
-Cooldown: 10 Seconds.  
-Note: This allows the player to sustain health without using Medkits.
+*Active Ability*: Heals the user for 25 health.  
+*Cooldown*: 10 Seconds.  
+*Note*: This allows the player to sustain health without using Medkits.
