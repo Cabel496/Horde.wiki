@@ -86,7 +86,7 @@ For each 1% health missing, grant 0.8% increase in damage.
 
 *Active Ability*: Movespeed reduced by 50%.  
 25% increased Global damage resistance.  
-25% increased Physical damage resistance.
+25% increased Physical damage resistance.  
 *Duration*: 5 seconds.  
 *Cooldown*: 25 Seconds.  
 *Note*: Pairing this with Liquid Armor perk allows you to become completely immune to Physical damage.
@@ -251,7 +251,7 @@ Provides a short invincibility frame.
 ## Aerial Guard
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/aerial_guard.png" width="128">
 
-Take 65% less Physical damage taken while in air.  
+65% less Physical damage taken while in air.  
 *Note*: Allows Berserker to block a significant amount of damage with a timed jump.
 
 ## Hemocannon
