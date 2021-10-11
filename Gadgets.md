@@ -92,7 +92,7 @@ For each 1% health missing, grant 0.8% increase in damage.
 
 *Active Ability*: Provides a short movement boost.  
 *Passive Ability*: Disables running.  
-20% increased Global damage resistance.
+20% increased Global damage resistance.  
 *Cooldown*: 5 Seconds.  
 *Note*: Essentially grants permanent damage resistance at the cost of mobility.
 
@@ -117,4 +117,13 @@ Heals 20 health.
 *Active Ability*: Shoots a chemical projectile.  
 Projectile deals 75 Poison damage.  
 Projectile heals 25 health to nearby players.  
-*Cooldown*: 10 Seconds. 
+*Cooldown*: 10 Seconds.
+
+## Healing Beam
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/healing_beam.png" width="128">
+
+*Active Ability*: Connects a healing beam between the user and target.  
+If the target is an enemy, leeches health from the target.  
+If the target is an ally, restores health to the ally.  
+*Cooldown*: 2 Seconds.  
+*Note*: The beam disconnects if the target is too far away.
