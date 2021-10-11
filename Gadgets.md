@@ -223,7 +223,7 @@ E-Parasite counts as a minion.
 E-Parasite deals continuous damage to enemies.  
 You leech health from damage dealt by E-Parasite.  
 Enemies killed while infected by E-Parasite explode on death.  
-*Duration*: 10 Seconds.
-*Cooldown*: 20 Seconds.
+*Duration*: 10 Seconds.  
+*Cooldown*: 20 Seconds.  
 *Note*: Since E-Parasite is a minion, all minion perks apply to it.
 
