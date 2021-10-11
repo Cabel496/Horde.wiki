@@ -102,3 +102,19 @@ For each 1% health missing, grant 0.8% increase in damage.
 Converts your armor to health.  
 Cannot convert past 250% health.  
 *Note*: Conversion occurs once per second. Receiving healing will not allow the player to accumulate extra health. Instead, he can only obtain extra health through sources of armor recovery (e.g. purchasing armor, armor regen).
+
+# Medic
+## Bio Diffuser
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/life_diffuser.png" width="128">
+
+*Active Ability*: Triggers a pulse that heals nearby players.  
+Heals 20 health.
+*Cooldown*: 8 Seconds. 
+
+## Projectile Launcher (Heal)
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/projectile_launcher_heal.png" width="128">
+
+*Active Ability*: Shoots a chemical projectile.  
+Projectile deals 75 Poison damage.  
+Projectile heals 25 health to nearby players.  
+*Cooldown*: 10 Seconds. 
