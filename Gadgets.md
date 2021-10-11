@@ -19,7 +19,7 @@ Gadgets are additional passive/active skills that can be purchased in Horde. Whi
 
 20% increased Poison damage resistance.
 ## Diamond Plating
-<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/heat_plating.png" width="128">
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/diamond_plating.png" width="128">
 
 10% increased Physical damage resistance.  
 *Note*: Physical damage sources include Ballistic, Melee, and Physics Interactions.
@@ -227,3 +227,36 @@ Enemies killed while infected by E-Parasite explode on death.
 *Cooldown*: 20 Seconds.  
 *Note*: Since E-Parasite is a minion, all minion perks apply to it.
 
+# Berserker
+## Berserker Armor
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/berserk_armor.png" width="128">
+
+*Active Ability*: 25% increased damage.  
+25% increased Global damage resistance.  
+25% increased move speed.  
+*Duration*: 8 Seconds.
+*Cooldown*: 30 Seconds.  
+
+## Flash
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/flash.png" width="128">
+
+*Active Ability*: Dashes forward, dealing 100 Slashing damage to all enemies on the path.  
+Provides a short invincibility frame.  
+*Cooldown*: 10 Seconds.  
+*Note*: Allows Berserker to engage/disengage easily. 
+
+## Aerial Guard
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/aerial_guard.png" width="128">
+
+Take 65% less Physical damage taken while in air. 
+*Note*: Allows Berserker to block a significant amount of damage with a timed jump.
+
+## Hemocannon
+<img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/hemocannon.png" width="128">
+
+*Active Ability*: Shoots a projectile at the cost of 10 health.  
+The projectile travels for a short distance and explodes.  
+The explosion deals 100 Slashing damage.  
+Has a maximum of 5 charges.  
+*Cooldown*: 0.5 Seconds.  
+*Note*: Provides a source of ranged attack at the cost of health. Players can choose to pair this with Bloodlust skill to regain the lost health.
