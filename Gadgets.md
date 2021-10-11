@@ -268,7 +268,7 @@ Has a maximum of 5 charges.
 ## Solar Array
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/solar_array.png" width="128">
 
-*Active Ability*: Drops an armor battery.
+*Active Ability*: Drops an armor battery.  
 *Cooldown*: 30 Seconds.
 
 ## Projectile Launcher (Shock)
@@ -290,7 +290,7 @@ Shockwave deals 125 Shock damage.
 
 *Active Ability*: Warden Aura rapidly generates a series of shockwaves.  
 Each shockwave deals 50 Shock damage.  
-*Duration*: 5 Seconds. 
+*Duration*: 5 Seconds.  
 *Cooldown*: 10 Seconds.  
 *Note*: Generates 1 shockwave every 0.25 Seconds. The shockwave range is affected by the range of you Warden's Aura.
 
