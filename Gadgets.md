@@ -11,9 +11,7 @@ Gadgets are additional passive/active skills that can be purchased in Horde. Whi
 ## Blast Plating
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/blast_plating.png" width="128">
 
-20% increased Blast damage resistance.
-
-Note: Purchasing this as Demolition allows you to become immune to Blast damage.
+20% increased Blast damage resistance.  Note: Purchasing this as Demolition allows you to become immune to Blast damage.
 ## Detoxifier
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/detoxifier.png" width="128">
 
@@ -21,5 +19,4 @@ Note: Purchasing this as Demolition allows you to become immune to Blast damage.
 ## Diamond Plating
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/heat_plating.png" width="128">
 
-10% increased Physical damage resistance.
-Note: Physical damage sources include Ballistic, Melee, and Physics Interactions.
+10% increased Physical damage resistance.  Note: Physical damage sources include Ballistic, Melee, and Physics Interactions.
