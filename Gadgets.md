@@ -7,11 +7,13 @@ Gadgets are additional passive/active skills that can be purchased in Horde. Whi
 ## Shock Plating
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/shock_plating.png" width="128">
 
-20% increased SHock and Sonic damage resistance.
+20% increased Shock and Sonic damage resistance.
 ## Blast Plating
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/blast_plating.png" width="128">
 
 20% increased Blast damage resistance.
+
+Note: Purchasing this as Demolition allows you to become immune to Blast damage.
 ## Detoxifier
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/detoxifier.png" width="128">
 
@@ -19,4 +21,5 @@ Gadgets are additional passive/active skills that can be purchased in Horde. Whi
 ## Diamond Plating
 <img src="https://github.com/tpan496/Horde/blob/main/content/materials/items/gadgets/heat_plating.png" width="128">
 
-10% increased Physical damage resistance. Physical damage sources include Ballistic, Melee, and Physics Interactions.
+10% increased Physical damage resistance.
+Note: Physical damage sources include Ballistic, Melee, and Physics Interactions.
