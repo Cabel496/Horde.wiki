@@ -1,3 +1,4 @@
+# Creating Custom Mutations
 The process is similar to creating custom configs. You want to put your addons in
 ```
 garrysmod/addons/your-addon/lua/horde/gamemode/mutations
