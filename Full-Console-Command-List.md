@@ -9,6 +9,7 @@
 - horde_start: Console variant for !start.
 - horde_enable_halo(0/1): Enable highlight for last 10 enemies. 1 by default.
 - horde_disable_default_gadget_use_key(0/1): Disable the default T key bind for using active gadget or not.
+- horde_sync_to_local: Syncs your ranks from the server with your local ranks. Takes the maximum of ranks.
 
 ### Server:
 You need to change these BEFORE your game/server starts to take effect.
