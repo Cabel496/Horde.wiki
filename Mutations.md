@@ -7,7 +7,7 @@ and use the format similar to the ones here: https://github.com/tpan496/Horde/tr
 
 # Mutation List
 ## Regeneration
-Regenerates 2% health per second. Caps at 100 * player count.
+Regenerates 2% health per second. Caps at 100.
 ## Frenzy
 Increased action speed.
 ## Nemesis
