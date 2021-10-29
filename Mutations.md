@@ -7,16 +7,16 @@ and use the format similar to the ones here: https://github.com/tpan496/Horde/tr
 
 # Mutation List
 ## Regeneration
-Regenerates health slowly
+Regenerates 2% health per second. Caps at 100 * player count.
 ## Frenzy
-Increased action speed
+Increased action speed.
 ## Nemesis
-Explodes on death
+Explodes on death, dealing damage based on health.
 ## Shielding
-Has a regenerable shield
+Has a regenerable shield. While the shield is active, the enemy is immune to damage.
 ## Charged
-Deals increased damage and SHOCK damage
+Deals increased damage and SHOCK damage.
 ## Giant
-Increased damage, health, and character size
+Increased damage, health, and character size.
 ## Decay
-When player is hit, disables all sources of healing for 5 seconds.
+When a player is hit, place a debuff that disables all sources of healing for 5 seconds.
