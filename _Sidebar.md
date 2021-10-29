@@ -7,7 +7,7 @@
 - [Class](https://github.com/tpan496/Horde/wiki/Class-Config)
 - [Map](https://github.com/tpan496/Horde/wiki/Map-Config)
 - [Perk](https://github.com/tpan496/Horde/wiki/Creating-Custom-Perks)
-- [Mutation](https://github.com/tpan496/Horde/wiki/Creating-Custom-Mutations)
+- [Mutation](https://github.com/tpan496/Horde/wiki/Mutations)
 - [Lua Item/Enemy Config Addon](https://github.com/tpan496/Horde/wiki/Creating-External-Lua-Config-Addons)
 - [Tips](https://github.com/tpan496/Horde/wiki/Tips)
 - [Numbers](https://github.com/tpan496/Horde/wiki/Numbers)
